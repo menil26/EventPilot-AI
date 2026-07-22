@@ -191,11 +191,11 @@ Add screenshots of:
 
 # 👨‍💻 Developed By
 
-**Menil Sri**
+Menil Sri M
+Shalini V
 
 Computer Science Engineering Student
 
-Anna University
 
 ---
 
