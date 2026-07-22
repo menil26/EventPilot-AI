@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EventPilot AI - Events</title>
+
+    <link rel="stylesheet" href="css/events.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>EventPilot AI</h2>
+
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    <i class="fas fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+
+            <li>
+                <a href="events.html" class="active">
+                    <i class="fas fa-calendar-alt"></i>
+                    Events
+                </a>
+            </li>
+
+
+            <li>
+                <a href="budget.html">
+                    <i class="fas fa-wallet"></i>
+                    Budget
+                </a>
+            </li>
+
+
+            <li>
+                <a href="volunteers.html">
+                    <i class="fas fa-users"></i>
+                    Volunteers
+                </a>
+            </li>
+
+
+            <li>
+                <a href="registration.html">
+                    <i class="fas fa-user-check"></i>
+                    Registration
+                </a>
+            </li>
+
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-user-circle"></i>
+                    Profile
+                </a>
+            </li>
+
+             <li>
+    <a href="ai-planner.html">
+        <i class="fas fa-robot"></i>
+        AI Planner
+    </a>
+</li>
+
+
+<li>
+    <a href="qr-registration.html">
+        <i class="fas fa-qrcode"></i>
+        QR Registration
+    </a>
+</li>
+
+
+<li>
+    <a href="rag.html">
+        <i class="fas fa-brain"></i>
+        RAG Knowledge Base
+    </a>
+</li>
+            <li>
+                <a href="index.html">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Logout
+                </a>
+            </li>
+
+
+        </ul>
+
+
+    </aside>
+
+
+
+
+    <!-- Main Content -->
+
+    <main class="content">
+
+
+        <h1>Event Management</h1>
+
+
+
+        <div class="form">
+
+
+            <input 
+            type="text"
+            id="title"
+            placeholder="Event Title">
+
+
+
+            <input 
+            type="text"
+            id="description"
+            placeholder="Event Description">
+
+
+
+            <input 
+            type="text"
+            id="venue"
+            placeholder="Venue">
+
+
+
+            <input 
+            type="date"
+            id="event_date">
+
+
+
+            <input 
+            type="number"
+            id="expected_participants"
+            placeholder="Expected Participants">
+
+
+
+            <button id="createBtn">
+                Create Event
+            </button>
+
+
+        </div>
+
+
+
+
+
+        <table>
+
+
+            <thead>
+
+                <tr>
+
+                    <th>Title</th>
+
+                    <th>Description</th>
+
+                    <th>Venue</th>
+
+                    <th>Date</th>
+
+                    <th>Participants</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+
+            <tbody id="eventTable">
+
+            </tbody>
+
+
+
+        </table>
+
+
+
+    </main>
+
+
+
+</div>
+
+
+
+
+<script src="js/api.js"></script>
+<script src="js/events.js"></script>
+
+
+
+</body>
+
+</html>

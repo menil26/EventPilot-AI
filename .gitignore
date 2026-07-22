@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# QR generated files
+qr_codes/
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+# Environment variables
+.env
+backend/.env
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# QR images
+backend/qr_codes/

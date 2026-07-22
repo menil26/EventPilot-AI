@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>EventPilot AI - QR Registration</title>
+
+<link rel="stylesheet" href="css/qr-registration.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>📱 Event Registration</h1>
+
+
+
+<div class="card">
+
+
+<label>Event ID</label>
+
+<input id="event_id" placeholder="Enter Event ID">
+
+
+
+<label>Name</label>
+
+<input id="name" placeholder="Participant Name">
+
+
+
+<label>Email</label>
+
+<input id="email" placeholder="Email">
+
+
+
+<label>Phone</label>
+
+<input id="phone" placeholder="Phone Number">
+
+
+
+<button type="button" onclick="registerParticipant()">
+
+Register & Generate QR
+
+</button>
+
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<h2>QR Code</h2>
+
+
+<img 
+id="qrImage"
+width="250"
+height="250"
+style="display:none;"
+>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<script src="js/api.js"></script>
+
+<script src="js/qr-registration.js"></script>
+
+
+</body>
+
+</html>
